@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(searchfit-seo:keyword-clustering)",
+      "Skill(searchfit-seo:seo-audit)",
+      "Skill(searchfit-seo:internal-linking)",
+      "Skill(searchfit-seo:technical-seo)",
+      "Skill(searchfit-seo:content-brief)",
+      "Skill(searchfit-seo:schema-markup)",
+      "Skill(searchfit-seo:ai-visibility)",
+      "Skill(searchfit-seo:content-translation)",
+      "Skill(searchfit-seo:broken-links)",
+      "Skill(searchfit-seo:on-page-seo)",
+      "Skill(searchfit-seo:content-strategy)",
+      "Skill(searchfit-seo:generate-schema)",
+      "Skill(searchfit-seo:translate-content)",
+      "Skill(searchfit-seo:create-content)",
+      "Skill(searchfit-seo:create-topic)",
+      "Skill(searchfit-seo:seo-check)",
+      "Skill(searchfit-seo:keyword-cluster)",
+      "Agent(searchfit-seo:content-strategist:AGENT)",
+      "Agent(searchfit-seo:seo-auditor:AGENT)",
+      "Agent(searchfit-seo:competitor-analyzer:AGENT)",
+      "WebFetch",
+      "WebSearch"
+    ]
+  }
+}
